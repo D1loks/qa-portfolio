@@ -19,3 +19,9 @@ A daily record of what I study on my way to a QA role.
 - **Done:** studied SDLC, STLC, Waterfall and Agile/Scrum and added notes/lifecycle.md.
 - **Learned:** STLC is a part of SDLC, Waterfall is sequential with testing at the end, Agile and Scrum work in sprints with testing in every sprint.
 - **Next:** severity vs priority, then test design techniques.
+
+## 2026-11-30 (late night)
+- **Hours:** 1
+- **Done:** studied functional and non-functional testing, smoke, sanity, regression, retest and exploratory testing, and added notes/test-types.md.
+- **Learned:** retest checks one fixed bug while regression checks the rest of the product, and smoke is wide and shallow while sanity is narrow.
+- **Next:** severity vs priority, then test design techniques.
