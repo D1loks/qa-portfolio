@@ -25,3 +25,9 @@ A daily record of what I study on my way to a QA role.
 - **Done:** studied functional and non-functional testing, smoke, sanity, regression, retest and exploratory testing, and added notes/test-types.md.
 - **Learned:** retest checks one fixed bug while regression checks the rest of the product, and smoke is wide and shallow while sanity is narrow.
 - **Next:** severity vs priority, then test design techniques.
+
+## 2026-11-30 (defects)
+- **Hours:** 1
+- **Done:** studied the bug life cycle, severity and priority, and added notes/defects.md.
+- **Learned:** severity is the technical impact of a bug and priority is how urgent the fix is for the business, so they can be different.
+- **Next:** test design techniques (equivalence partitioning and boundary value analysis).
