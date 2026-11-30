@@ -7,3 +7,9 @@ A daily record of what I study on my way to a QA role.
 - **Done:** created the qa-portfolio repository and added the README.
 - **Learned:** basic Git workflow (init, add, commit, remote, push).
 - **Questions:** none yet.
+
+## 2026-11-30 (evening)
+- **Hours:** 1
+- **Done:** wrote the QA, QC and testing definitions in my own words and added them to notes/glossary.md.
+- **Learned:** QA is about the process and prevents defects, QC checks the final product, and testing is a part of QC.
+- **Next:** SDLC and STLC, then severity vs priority.
