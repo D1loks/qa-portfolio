@@ -31,3 +31,9 @@ A daily record of what I study on my way to a QA role.
 - **Done:** studied the bug life cycle, severity and priority, and added notes/defects.md.
 - **Learned:** severity is the technical impact of a bug and priority is how urgent the fix is for the business, so they can be different.
 - **Next:** test design techniques (equivalence partitioning and boundary value analysis).
+
+## 2026-12-05 (test cases)
+- **Time:** 2 h
+- **Done:** wrote 8 test cases for the Sauce Demo login page in Excel.
+- **Learned:** the fields of a good test case (ID, title, preconditions, steps, test data, expected result, priority, actual result, status), how to choose priority, and that status is Pass, Fail or Blocked, not Positive or Negative.
+- **Next:** review the test cases, move them to Markdown and try TestRail.
