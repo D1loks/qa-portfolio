@@ -37,3 +37,10 @@ A daily record of what I study on my way to a QA role.
 - **Done:** wrote 8 test cases for the Sauce Demo login page in Excel.
 - **Learned:** the fields of a good test case (ID, title, preconditions, steps, test data, expected result, priority, actual result, status), how to choose priority, and that status is Pass, Fail or Blocked, not Positive or Negative.
 - **Next:** review the test cases, move them to Markdown and try TestRail.
+
+## 2026-12-05 (test case review)
+- **Time:** 45 min
+- **Done:** reviewed and improved my 8 login test cases.
+- **Changed:** merged 8 sheets into one table with one row per test case, fixed typos, replaced Login with Username to match the UI, made empty-field steps explicit, moved the login into the steps of the logout test, wrote expected results in present tense, added a Type column and adjusted priorities.
+- **Learned:** a test case should be clear enough for another person to run it without questions, and repeating test cases with different data are good candidates for automation.
+- **Next:** convert the table to Markdown and try TestRail.
