@@ -62,3 +62,13 @@ A daily record of what I study on my way to a QA role.
 * **Fixed:** pytest ran 7 of 8 tests because one function name did not start with test\_. I renamed it, and pytest --collect-only -q shows which tests get collected.
 * **Next:** add a README table that maps each manual test case to its automated test, convert the test cases to Markdown and try TestRail.
 
+## 2026-12-09 (test case update)
+
+* **Time:** 4.5 h
+* **Done:** improved my Sauce Demo test cases, ran every new test case manually and recorded the results. The table now has 61 test cases in 4 modules (Login, Inventory, Cart, Checkout): 47 Pass and 14 Fail.
+* **Changed:** removed a duplicate test case and empty rows, fixed typos and the cart/card mistake, wrote expected results in present tense and made preconditions one style, added the Module, Severity and Bug ID columns, dropdown lists for Module, Priority, Type, Status and Severity, a filter, a frozen header and colours for Pass and Fail, gave the test cases IDs with module prefixes (LOGIN, INV, CART, CHK), and renamed the file to saucedemo-test-cases.xlsx because it covers more than login.
+* **Added:** a Summary sheet with formulas that count test cases by module and status and failed test cases by severity, and 37 new test cases: more login checks (Enter key, letter case, spaces, SQL injection and a script tag in the username, masked password, direct URL without login, Back button after logout, session after refresh, error\_user, visual\_user and performance\_glitch\_user), the same inventory, cart and checkout checks for standard\_user, and checkout validation.
+* **Found:** sorting, cart, product details and checkout fail for problem\_user and error\_user but pass for standard\_user, so those bugs belong to the accounts. Checkout can also be completed with an empty cart (total $0.00).
+* **Learned:** a bug found with problem\_user needs a baseline test with standard\_user, and a Fail should be double-checked before it is recorded: my Fail for the password field was a mistake, because DevTools shows type="password" and the characters are hidden.
+* **Next:** add more automated test cases for the new rows in the table, then the README table that maps manual to automated test cases, Markdown and TestRail.
+
