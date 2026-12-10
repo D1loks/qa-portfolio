@@ -1,4 +1,4 @@
-﻿# Study Log
+# Study Log
 
 A daily record of what I study on my way to a QA role.
 
@@ -72,3 +72,12 @@ A daily record of what I study on my way to a QA role.
 * **Learned:** a bug found with problem\_user needs a baseline test with standard\_user, and a Fail should be double-checked before it is recorded: my Fail for the password field was a mistake, because DevTools shows type="password" and the characters are hidden.
 * **Next:** add more automated test cases for the new rows in the table, then the README table that maps manual to automated test cases, Markdown and TestRail.
 
+## 2026-12-10 (login test automation)
+
+* **Time:** 1 h
+* **Done:** automated all 27 Sauce Demo login test cases (LOGIN-001 to LOGIN-027) with Playwright and pytest. All 27 tests pass.
+* **Changed:** split the project into a tests folder with test\_login.py, added conftest.py with a login\_as fixture so the tests do not repeat the login steps, added pytest.ini and .gitignore, named the tests by test case ID, and grouped test cases with the same steps and different data into one test with pytest.mark.parametrize.
+* **Learned:** how to share steps between tests with a fixture, how parametrize runs one test with several data sets, how to check that no alert appears with page.on("dialog"), and that expect waits 5 seconds by default, so a slow page needs a bigger timeout.
+* **Found:** for performance\_glitch\_user the page address changes at once but the product list appears after about 5 seconds, so the test waits for the product list.
+* **Fixed:** pytest failed with "fixture 'page' not found" because pytest-playwright was not installed for the Python that PyCharm uses. I installed it there.
+* **Next:** automate the inventory, cart and checkout test cases in their own files, then the README table that maps manual test cases to automated ones, Markdown and TestRail.
